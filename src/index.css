@@ -1,0 +1,32 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+/* Custom styles or overrides can go here */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply font-sans text-gray-800 bg-white;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  @apply font-heading;
+}
+
+/* For NavLink active state */
+.nav-link-active {
+  @apply text-primary-dark font-semibold border-b-2 border-primary-dark;
+}
+
+@media (min-width: 768px) {
+  .nav-link-active {
+    @apply border-b-2 border-primary-dark;
+  }
+}
+
+/* For mobile menu active state */
+.mobile-nav-link-active {
+  @apply bg-primary-light text-white;
+}
